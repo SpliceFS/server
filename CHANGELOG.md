@@ -6,6 +6,10 @@ the SpliceFS server, `splicefsd`.
 
 About SpliceFS, with links to the change log of every part: https://bluerival.com/oss/splicefs
 
+## [0.10.2] - 2026-12-14
+
+- Internal: the change log links to the new page about SpliceFS, https://bluerival.com/oss/splicefs.
+
 ## [0.10.1] - 2026-11-21
 
 - Fixed: `splicefsdctl cluster init` and `user add` work on a server that has not started yet.
