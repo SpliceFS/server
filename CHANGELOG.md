@@ -6,6 +6,10 @@ the SpliceFS server, `splicefsd`.
 
 About SpliceFS, with links to the change log of every part: https://bluerival.com/oss/splicefs
 
+## [0.10.3] - 2027-01-01
+
+- Internal: the change log links to the new page about SpliceFS, https://bluerival.com/oss/splicefs.
+
 ## [0.10.2] - 2027-01-01
 
 - The security policy says that version 0 is strictly for non-production use, and that all our
