@@ -6,6 +6,12 @@ the SpliceFS server, `splicefsd`.
 
 The change log of all parts of SpliceFS, side by side: https://splicefs.org/changelog/
 
+## [0.10.2] - 2027-01-01
+
+- The security policy says that version 0 is strictly for non-production use, and that all our
+  software is used at your own risk and has no warranty.
+- The security policy no longer promises a time for an answer or a fix for version 0.
+
 ## [0.10.1] - 2026-11-21
 
 - Fixed: `splicefsdctl cluster init` and `user add` work on a server that has not started yet.
